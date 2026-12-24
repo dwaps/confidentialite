@@ -1,1 +1,15 @@
-# confidentialite
+# Politiques de confidentialité
+
+Une page par application, publiée par GitHub Pages sur
+<https://dwaps.github.io/confidentialite/>.
+
+| Application | Page |
+|---|---|
+| Repères bibliques | <https://dwaps.github.io/confidentialite/reperes-bibliques/> |
+
+## Ajouter une application
+
+1. Créer un dossier au nom de l'application, avec un fichier `index.html`.
+2. L'ajouter à la liste de `index.html`, à la racine, et au tableau ci-dessus.
+
+Une adresse déjà donnée à Google Play ne doit plus changer.

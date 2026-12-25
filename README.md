@@ -6,6 +6,7 @@ Une page par application, publiée par GitHub Pages sur
 | Application | Page |
 |---|---|
 | Repères bibliques | <https://dwaps.github.io/confidentialite/reperes-bibliques/> |
+| Lire Jonas en hébreu biblique | <https://dwaps.github.io/confidentialite/lire-jonas/> |
 
 ## Ajouter une application
 

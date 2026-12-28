@@ -8,6 +8,7 @@ Une page par application, publiée par GitHub Pages sur
 | Repères bibliques | <https://dwaps.github.io/confidentialite/reperes-bibliques/> |
 | Lire Jonas en hébreu biblique | <https://dwaps.github.io/confidentialite/lire-jonas/> |
 | Le Mobile | <https://dwaps.github.io/confidentialite/le-mobile/> |
+| Sheetlight | <https://dwaps.github.io/confidentialite/sheetlight/> |
 
 ## Ajouter une application
 

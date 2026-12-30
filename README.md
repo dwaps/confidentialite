@@ -6,8 +6,8 @@ Une page par application, publiée par GitHub Pages sur
 | Application | Page |
 |---|---|
 | Repères bibliques | <https://dwaps.github.io/confidentialite/reperes-bibliques/> |
-| Lire Jonas en hébreu biblique | <https://dwaps.github.io/confidentialite/lire-jonas/> |
-| Le Mobile | <https://dwaps.github.io/confidentialite/le-mobile/> |
+| Lire Jonas en hébreu biblique | <https://dwaps.github.io/confidentialite/lire-jonas/> (conditions : <https://dwaps.github.io/confidentialite/lire-jonas/conditions/>) |
+| Le Mobile | <https://dwaps.github.io/confidentialite/le-mobile/> (français et anglais, sur la même page) |
 | Sheetlight | <https://dwaps.github.io/confidentialite/sheetlight/> (conditions : <https://dwaps.github.io/confidentialite/sheetlight/conditions/>) ; anglais : <https://dwaps.github.io/confidentialite/sheetlight/en/> (terms : <https://dwaps.github.io/confidentialite/sheetlight/en/terms/>) |
 | Tracklight | <https://dwaps.github.io/confidentialite/tracklight/> (conditions : <https://dwaps.github.io/confidentialite/tracklight/conditions/>) ; anglais : <https://dwaps.github.io/confidentialite/tracklight/en/> (terms : <https://dwaps.github.io/confidentialite/tracklight/en/terms/>) |
 

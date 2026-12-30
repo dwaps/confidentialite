@@ -9,6 +9,7 @@ Une page par application, publiée par GitHub Pages sur
 | Lire Jonas en hébreu biblique | <https://dwaps.github.io/confidentialite/lire-jonas/> |
 | Le Mobile | <https://dwaps.github.io/confidentialite/le-mobile/> |
 | Sheetlight | <https://dwaps.github.io/confidentialite/sheetlight/> (conditions : <https://dwaps.github.io/confidentialite/sheetlight/conditions/>) |
+| Tracklight | <https://dwaps.github.io/confidentialite/tracklight/> (conditions : <https://dwaps.github.io/confidentialite/tracklight/conditions/>) |
 
 ## Ajouter une application
 
